@@ -1,3 +1,6 @@
+`2020-09-01`
+-   Add electron
+
 `2019-10-15`
 -   Add typescript
 
